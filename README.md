@@ -1,20 +1,49 @@
-# Universal Store Sales & Customer Retention System 🚀
+# Store-Sales-Retention-System (StoreSalesDeck)
+
+Interactive browser-based sales engineering, pricing psychology, SPIN/FAB pitch, and 90-day customer retention toolkit delivered as a zero-backend single-file web application.
+
+**Portfolio & Live Showcase:** [ahmed-smail.me](https://ahmed-smail.me)
+
+---
 
 ## Overview
-An interactive, browser-based sales engineering and customer retention blueprint designed for E-commerce, SaaS, and B2B stores. This project translates theoretical sales strategies into a practical, interactive toolkit, demonstrating the intersection of software development and professional sales mechanics.
+
+Built as an applied capstone for the **Professional Selling Skills** program at **Alfaisal University (KLD)**, `StoreSalesDeck` translates structured consultative selling frameworks into immediate client-side calculation and presentation workflows for e-commerce, SaaS, and B2B teams.
+
+---
 
 ## Key Features
-* **Interactive Sales Architecture:** A dynamic 5-stage funnel from initial pricing psychology to lifetime customer lock-in.
-* **FAB Pitch Builder:** An automated script generator that converts raw product features into compelling customer benefits.
-* **Objection Simulator (LAER):** An interactive module for handling common sales objections using the Listen, Acknowledge, Explore, Respond method.
-* **LTV & Retention Calculator:** A financial simulation engine using Chart.js to project annual revenue scaling through post-sale follow-ups.
 
-## Academic Certification & Application
-This tool was developed as a practical, capstone-style application of the principles mastered in the **Professional Selling Skills** certification offered by **Alfaisal University | KLD** via Coursera. 
+- **5-Stage Consultative Workflow:** Structured progression from pricing calculation and discovery diagnostics to post-sale customer lock-in.
+- **FAB Value Pitch Builder:** Converts product attributes directly into quantified buyer advantages and business outcomes.
+- **LAER Objection Handler:** Guided framework (Listen, Acknowledge, Explore, Respond) for common commercial negotiation points.
+- **90-Day LTV & Retention Calculator:** Interactive revenue and cohort projection powered by Chart.js with clean DOM fallback rendering.
 
-📄 [View the Official Certificate](./Certificates/Professional_Selling_Skills_Alfaisal_Univ.pdf)
+---
 
-## Tech Stack
-* **Frontend:** HTML5, CSS3, Tailwind CSS
-* **Data Visualization:** Chart.js (with native HTML/CSS zero-dependency fallbacks)
-* **Logic:** Vanilla JavaScript
+## Architecture & Repository Structure
+
+| File | Description |
+| :--- | :--- |
+| `index.html` | Self-contained HTML5, Tailwind CSS CDN, Chart.js, and Vanilla JavaScript application |
+| `Certificates/Professional_Selling_Skills_Alfaisal_Univ.pdf` | Official Alfaisal University KLD certificate of completion |
+
+---
+
+## Usage
+
+Zero build step or backend server required:
+
+```bash
+git clone https://github.com/ahmedfsmaili2009-cmd/Store-Sales-Retention-System.git
+cd Store-Sales-Retention-System
+# Open index.html directly in any modern browser, or serve locally:
+python -m http.server 8000
+```
+
+---
+
+## Academic Verification
+
+- **Professional Selling Skills — Alfaisal University | KLD (98%):** [View Official Certificate](./Certificates/Professional_Selling_Skills_Alfaisal_Univ.pdf)
+- **Full Portfolio Context:** [https://ahmed-smail.me](https://ahmed-smail.me)
