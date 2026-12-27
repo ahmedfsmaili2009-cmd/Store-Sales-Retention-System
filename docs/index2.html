@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" id="meta-theme-color" content="#FAF8F5">
+  <title>StoreSalesDeck — Ahmed Smaili</title>
+  <meta name="description" content="Architecture and documentation for StoreSalesDeck, an interactive pricing, SPIN/FAB pitch, LAER objection, and 90-day retention toolkit.">
+  <meta name="author" content="Ahmed Smaili">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://ahmed-smail.me/Store-Sales-Retention-System/index2.html">
+  <link rel="alternate" hreflang="en" href="https://ahmed-smail.me/Store-Sales-Retention-System/index2.html">
+  <link rel="alternate" hreflang="ar" href="https://ahmed-smail.me/Store-Sales-Retention-System/ar/">
+  <link rel="alternate" hreflang="fr" href="https://ahmed-smail.me/Store-Sales-Retention-System/fr/">
+  <link rel="alternate" hreflang="x-default" href="https://ahmed-smail.me/Store-Sales-Retention-System/index2.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://ahmed-smail.me/Store-Sales-Retention-System/index2.html">
+  <meta property="og:title" content="StoreSalesDeck — Ahmed Smaili">
+  <meta property="og:description" content="Architecture and documentation for StoreSalesDeck, an interactive pricing, SPIN/FAB pitch, LAER objection, and 90-day retention toolkit.">
+  <meta property="og:image" content="https://ahmed-smail.me/Store-Sales-Retention-System/assets/sells-project.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="StoreSalesDeck — Ahmed Smaili">
+  <meta name="twitter:description" content="Architecture and documentation for StoreSalesDeck, an interactive pricing, SPIN/FAB pitch, LAER objection, and 90-day retention toolkit.">
+  <meta name="twitter:image" content="https://ahmed-smail.me/Store-Sales-Retention-System/assets/sells-project.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "StoreSalesDeck", "description": "Architecture and documentation for StoreSalesDeck, an interactive pricing, SPIN/FAB pitch, LAER objection, and 90-day retention toolkit.", "url": "https://ahmed-smail.me/Store-Sales-Retention-System/index2.html", "codeRepository": "https://github.com/ahmedfsmaili2009-cmd/Store-Sales-Retention-System", "inLanguage": "en", "programmingLanguage": "JavaScript", "author": {"@type": "Person", "@id": "https://ahmed-smail.me/#person", "name": "Ahmed Smaili", "alternateName": "احمد بن فتحي اسماعلي", "url": "https://ahmed-smail.me/", "sameAs": ["https://github.com/ahmedfsmaili2009-cmd", "https://www.linkedin.com/in/ahmedsmaili09/"]}, "about": {"@type": "SoftwareSourceCode", "name": "StoreSalesDeck", "url": "https://ahmed-smail.me/Store-Sales-Retention-System/", "codeRepository": "https://github.com/ahmedfsmaili2009-cmd/Store-Sales-Retention-System"}}</script>
+  <noscript><style>.reveal-item{opacity:1!important;transform:none!important}#nav-toggle,#theme-toggle{display:none!important}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+
+  <div class="owner-banner" role="region" aria-label="Author note">
+    <div class="owner-banner-inner">
+      <span class="owner-banner-mark" aria-hidden="true" dir="ltr">AS<span>.</span></span>
+      <span class="owner-banner-text">Hi, I’m Ahmed. This is one of my projects.</span>
+      <a class="owner-banner-link" href="https://ahmed-smail.me/">View my portfolio</a>
+    </div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="nav-container">
+      <a class="brand-logo" href="#hero">
+        <span class="brand-monogram" aria-hidden="true" dir="ltr">AS<span>.</span></span>
+        <span class="brand-text-wrap">
+          <span class="brand-name ltr-iso">StoreSalesDeck</span>
+          <span class="brand-sub">RETAIL ANALYTICS · CONSULTATIVE SELLING</span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#overview"><span class="nav-num">01</span>Overview</a></li>
+          <li><a class="nav-link" href="#pipeline"><span class="nav-num">02</span>Workflow</a></li>
+          <li><a class="nav-link" href="#arch"><span class="nav-num">03</span>Structure</a></li>
+          <li><a class="nav-link" href="#limits"><span class="nav-num">04</span>Scope</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <details class="languages">
+          <summary class="btn-theme-toggle" title="Language" aria-label="Language">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"></circle><ellipse cx="12" cy="12" rx="4.2" ry="9.5"></ellipse><path d="M2.5 12h19"></path></svg>
+          </summary>
+          <div class="language-list">
+            <a href="./index2.html" hreflang="en" aria-current="page">English</a>
+            <a href="./ar/" hreflang="ar">Arabic</a>
+            <a href="./fr/" hreflang="fr">French</a>
+          </div>
+        </details>
+        <button type="button" class="btn-theme-toggle" id="theme-toggle" aria-label="Switch color theme" aria-pressed="false" title="Switch color theme">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+        </button>
+        <a class="btn btn-primary btn-sm nav-cta" href="./">Launch StoreSalesDeck</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+          <span class="sr-only">Toggle navigation menu</span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="ambient-geometry" id="ambient-geometry" aria-hidden="true"><canvas id="ambient-canvas" aria-hidden="true"></canvas></div>
+
+  <main id="main-content">
+    <section class="hero-section" id="hero">
+      <div class="hero-blueprint-bg" id="hero-blueprint-bg" aria-hidden="true"><canvas id="contours" aria-hidden="true"></canvas></div>
+      <div class="container hero-container">
+        <div class="hero-grid">
+          <div class="hero-main">
+            <span class="project-hero-lead-eyebrow">PROJECT DOCUMENTATION · ZERO-BACKEND WEB APP</span>
+            <h1 class="project-hero-title">StoreSalesDeck</h1>
+            <blockquote class="hero-bio-callout"><p>Documentation and architecture overview for StoreSalesDeck — the original interactive 8-slide sales and 90-day retention web app running directly at the project’s main URL.</p></blockquote>
+            <div class="hero-actions"><a class="btn btn-primary" href="./">Launch StoreSalesDeck <span class="ext-arrow" aria-hidden="true">→</span></a><a class="btn btn-secondary" href="https://github.com/ahmedfsmaili2009-cmd/Store-Sales-Retention-System" target="_blank" rel="noopener noreferrer">Source on GitHub <span class="ext-arrow" aria-hidden="true">↗</span></a></div>
+          </div>
+          <aside class="hero-aside" aria-label="StoreSalesDeck interface">
+            <button type="button" class="hero-showcase-frame" data-shot-index="0" aria-label="Inspect screenshot · StoreSalesDeck">
+              <div class="window-chrome">
+                <span class="window-dots" aria-hidden="true"><span class="window-dot"></span><span class="window-dot"></span><span class="window-dot"></span></span>
+                <span class="window-filename" dir="ltr">index.html</span>
+                <span class="window-inspect">Inspect screenshot ↗</span>
+              </div>
+              <div class="window-viewport">
+                <img src="assets/sells-project.png" alt="Original interactive 8-slide StoreSalesDeck workspace: pricing, SPIN discovery, FAB pitch, LAER objections, and LTV simulator." width="1366" height="720">
+              </div>
+              <div class="hero-showcase-caption">Original interactive 8-slide StoreSalesDeck workspace: pricing, SPIN discovery, FAB pitch, LAER objections, and LTV simulator.</div>
+            </button>
+          </aside>
+        </div>
+
+        <div class="v4-stats-row">
+          <div class="metric-card bento-tile reveal-item"><div class="metric-top"><span class="metric-number ltr-iso">8 slides</span></div><h3 class="metric-label">Interactive deck</h3><p class="metric-desc">Setup, 5 sales stages, Lab, and Golden Rules.</p></div>
+                <div class="metric-card bento-tile reveal-item"><div class="metric-top"><span class="metric-number ltr-iso">0</span></div><h3 class="metric-label">Backend servers</h3><p class="metric-desc">Runs directly in the browser from index.html.</p></div>
+                <div class="metric-card bento-tile reveal-item"><div class="metric-top"><span class="metric-number ltr-iso">90 days</span></div><h3 class="metric-label">Retention loop</h3><p class="metric-desc">Post-sale Day 1, 3, 14, 30, and 90 cadence.</p></div>
+                <div class="metric-card bento-tile reveal-item"><div class="metric-top"><span class="metric-number ltr-iso">98%</span></div><h3 class="metric-label">Course grade</h3><p class="metric-desc">Alfaisal University Professional Selling Skills.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="dossier-shell" id="dossier-shell">
+      <aside class="dossier-index-rail" id="dossier-index-rail" aria-label="Section index">
+        <div class="rail-sticky-inner">
+          <div class="rail-header">
+            <span class="rail-kicker">PROJECT DOSSIER</span>
+            <span class="rail-cohort">2027</span>
+          </div>
+          <nav class="rail-nav" aria-label="Sections">
+            <span class="rail-track" aria-hidden="true"><span class="rail-progress-fill" id="rail-progress-fill"></span></span>
+            <ul class="rail-list">
+              <li><a class="rail-link is-active" href="#overview" data-rail-target="overview"><span class="rail-num">01</span><span class="rail-text">Overview</span></a></li>
+              <li><a class="rail-link" href="#pipeline" data-rail-target="pipeline"><span class="rail-num">02</span><span class="rail-text">Workflow</span></a></li>
+              <li><a class="rail-link" href="#arch" data-rail-target="arch"><span class="rail-num">03</span><span class="rail-text">Structure</span></a></li>
+              <li><a class="rail-link" href="#limits" data-rail-target="limits"><span class="rail-num">04</span><span class="rail-text">Scope</span></a></li>
+            </ul>
+          </nav>
+          <div class="rail-footer-meta"><span dir="ltr">ahmed-smail.me</span></div>
+        </div>
+      </aside>
+      <div class="dossier-main-column">
+        <section class="section" id="overview" data-section-index="01"><div class="container"><div class="section-header"><div class="section-eyebrow"><span class="section-num">01</span><span class="section-tag">WHY THIS TOOL</span></div><h2 class="section-title">Asking what matters <em>before making an offer</em></h2><p class="section-desc">Turns consultative selling questions, value mapping, objection handling, and follow-up schedules into immediate client-side tools.</p></div><div class="v4-grid-3"><article class="v4-card reveal-item"><span class="v4-card-kicker">LAUNCH APPLICATION</span><h3>Original app preserved</h3><p>The complete interactive StoreSalesDeck runs directly at index.html — unchanged in logic, calculations, and print layout.</p></article>
+<article class="v4-card reveal-item"><span class="v4-card-kicker">INTERACTIVE LAB</span><h3>FAB, LAER &amp; LTV</h3><p>Includes a pitch builder, objection battlecards with a reflex quiz, and a 4-quarter retention simulator with offline DOM bars and Chart.js.</p></article>
+<article class="v4-card reveal-item"><span class="v4-card-kicker">PRINT READY</span><h3>A4 / PDF export</h3><p>Dedicated print styles let store teams export clean handouts without extra software.</p></article></div></div></section><section class="section" id="pipeline" data-section-index="02"><div class="container"><div class="section-header"><div class="section-eyebrow"><span class="section-num">02</span><span class="section-tag">5-STAGE PIPELINE</span></div><h2 class="section-title">From foundation to <em>repeat buyers</em></h2><p class="section-desc">Structured progression translated directly from the Alfaisal University curriculum.</p></div><div class="v4-grid-2"><article class="v4-card reveal-item"><span class="v4-card-kicker">STAGE 1</span><h3>Foundation &amp; pricing</h3><p>3-tier pricing structure and margin clarity.</p></article>
+<article class="v4-card reveal-item"><span class="v4-card-kicker">STAGE 2</span><h3>Discovery (70/30 rule)</h3><p>Listen 70%, diagnose customer needs with SPIN questions.</p></article>
+<article class="v4-card reveal-item"><span class="v4-card-kicker">STAGE 3</span><h3>FAB value pitch</h3><p>Map features to buyer advantages and tangible benefits.</p></article>
+<article class="v4-card reveal-item"><span class="v4-card-kicker">STAGE 4–5</span><h3>LAER closing &amp; follow-up</h3><p>Isolate objections and schedule 90-day post-sale check-ins.</p></article></div></div></section><section class="section" id="arch" data-section-index="03"><div class="container"><div class="section-header"><div class="section-eyebrow"><span class="section-num">03</span><span class="section-tag">ARCHITECTURE</span></div><h2 class="section-title">Dual entry-point <em>repository structure</em></h2><p class="section-desc">index.html runs the interactive application directly, while index2.html hosts this portfolio-styled documentation.</p></div><div class="v4-table-wrap reveal-item"><table class="v4-table"><thead><tr><th>File / module</th><th>Responsibility</th></tr></thead><tbody><tr><td><code>index.html</code></td><td>Primary URL — original interactive 8-slide StoreSalesDeck web application.</td></tr>
+<tr><td><code>index2.html / ar/ / fr/</code></td><td>Editorial documentation pages aligned with ahmed-smail.me.</td></tr>
+<tr><td><code>app.html</code></td><td>Compatibility redirect to ./ (noindex, canonicalized to index.html).</td></tr>
+<tr><td><code>Certificates/</code></td><td>Verified Alfaisal University KLD completion certificate.</td></tr></tbody></table></div><div class="v4-code-wrap reveal-item"><div class="v4-code-bar"><span>Local setup</span><span>shell</span></div><pre><code>git clone https://github.com/ahmedfsmaili2009-cmd/Store-Sales-Retention-System.git
+cd Store-Sales-Retention-System
+python -m http.server 8000</code></pre></div></div></section><section class="section" id="limits" data-section-index="04"><div class="container"><div class="section-header"><div class="section-eyebrow"><span class="section-num">04</span><span class="section-tag">SCOPE &amp; COURSEWORK</span></div><h2 class="section-title">Assumptions & <em>verification</em></h2></div><article class="v4-card reveal-item"><ul><li>Educational calculation and presentation tool; revenue numbers depend strictly on user-entered assumptions and are not market forecasts.</li>
+<li>Runs client-side with sample profiles; do not enter real confidential customer personal data.</li>
+<li>The original interactive app (index.html) loads Tailwind CSS and Chart.js from public CDNs, with offline native DOM bar fallbacks for the LTV view.</li></ul></article><div class="v4-cred-note reveal-item"><span>Applied capstone for Professional Selling Skills — Alfaisal University | KLD (98%, I79BM5H5ORAM).</span><a href="https://coursera.org/verify/I79BM5H5ORAM" target="_blank" rel="noopener noreferrer">Verify on Coursera ↗</a></div></div></section>
+      </div>
+    </div>
+  </main>
+
+  <div class="mobile-index" id="mobile-section-index" aria-label="Section index">
+    <button type="button" class="mobile-index-toggle" id="mobile-index-toggle" aria-expanded="false" aria-controls="mobile-index-panel" aria-label="Toggle section index">
+      <span class="mobile-index-num" id="mobile-index-num">01</span>
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+    </button>
+    <nav class="mobile-index-panel" id="mobile-index-panel" aria-label="Sections" hidden>
+      <div class="mobile-index-head"><span>PROJECT DOSSIER</span><span>2027</span></div>
+      <ul class="mobile-index-list">
+        <li><a class="mobile-index-link is-active" href="#overview" data-rail-target="overview"><span class="rail-num">01</span><span>Overview</span></a></li>
+        <li><a class="mobile-index-link" href="#pipeline" data-rail-target="pipeline"><span class="rail-num">02</span><span>Workflow</span></a></li>
+        <li><a class="mobile-index-link" href="#arch" data-rail-target="arch"><span class="rail-num">03</span><span>Structure</span></a></li>
+        <li><a class="mobile-index-link" href="#limits" data-rail-target="limits"><span class="rail-num">04</span><span>Scope</span></a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="v4-colophon-row">
+        <div>
+          <div class="v4-colophon-title"><span class="v4-colophon-mark">Ahmed Smaili</span><span>· Independent project</span></div>
+          <p class="v4-colophon-sub">King Abdullah High School · Computer Science &amp; Engineering · 2027</p>
+        </div>
+        <nav class="v4-colophon-links" aria-label="Footer">
+          <a href="https://ahmed-smail.me/">Portfolio</a>
+          <a href="https://github.com/ahmedfsmaili2009-cmd/Store-Sales-Retention-System" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/ahmedsmaili09/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="#hero">Back to top ↑</a>
+        </nav>
+      </div>
+      <nav class="footer-projects-nav" aria-label="Project websites">
+        <p class="footer-projects-label">Project websites</p>
+        <ul class="footer-projects-list">
+          <li><a href="https://ahmed-smail.me/AegisMCP/" dir="ltr">AegisMCP</a></li>
+          <li><a href="https://ahmed-smail.me/SecureVault-IEE/" dir="ltr">SecureVault-IEE</a></li>
+          <li><a href="https://ahmed-smail.me/OmniVault-AI-Enterprise/" dir="ltr">OmniVault-AI-Enterprise</a></li>
+          <li><a href="https://ahmed-smail.me/Secure-Encryption-Tool/" dir="ltr">Secure-Encryption-Tool</a></li>
+          <li><a href="https://ahmed-smail.me/Store-Sales-Retention-System/index2.html" dir="ltr" aria-current="page">StoreSalesDeck</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="shot-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="shot-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <div class="modal-kicker" id="shot-modal-kicker" dir="ltr"></div>
+          <h3 class="modal-title" id="shot-modal-title"></h3>
+        </div>
+        <button type="button" class="modal-close-btn" id="shot-close" aria-label="Close">×</button>
+      </div>
+      <div class="modal-body">
+        <img class="modal-certificate-image" id="shot-modal-img" src="" alt="">
+        <p id="shot-modal-cap" style="font-size:.93rem;color:var(--text-secondary);"></p>
+      </div>
+      <div class="modal-footer">
+        <div class="gallery-step" id="shot-step" hidden>
+          <button type="button" class="btn btn-secondary btn-sm" id="shot-prev">Previous</button>
+          <span id="shot-count">1 / 1</span>
+          <button type="button" class="btn btn-secondary btn-sm" id="shot-next">Next</button>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" onclick="document.getElementById('shot-close').click()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script id="gallery-data" type="application/json">[{"src": "assets/sells-project.png", "file": "index.html", "title": "StoreSalesDeck interactive app", "desc": "Full zero-backend browser tool running at the primary URL."}]</script>
+  <script src="assets/main.js" defer></script>
+</body>
+</html>
