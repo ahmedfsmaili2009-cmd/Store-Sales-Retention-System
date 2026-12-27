@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmed-smail.me/Store-Sales-Retention-System/sitemap.xml
